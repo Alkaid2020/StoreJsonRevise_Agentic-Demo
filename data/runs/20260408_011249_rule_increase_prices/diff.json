@@ -1,0 +1,1759 @@
+{
+  "run_id": "20260408_011249_rule_increase_prices",
+  "mode": "rule",
+  "label": "increase_prices",
+  "timestamp": "20260408_011249",
+  "changed_count": 250,
+  "changes": [
+    {
+      "entity": "product",
+      "id": "prod_00001",
+      "field_path": "price.base",
+      "before": 51.59,
+      "after": 56.75
+    },
+    {
+      "entity": "product",
+      "id": "prod_00002",
+      "field_path": "price.base",
+      "before": 13.38,
+      "after": 14.72
+    },
+    {
+      "entity": "product",
+      "id": "prod_00003",
+      "field_path": "price.base",
+      "before": 31.92,
+      "after": 35.11
+    },
+    {
+      "entity": "product",
+      "id": "prod_00004",
+      "field_path": "price.base",
+      "before": 94.24,
+      "after": 103.66
+    },
+    {
+      "entity": "product",
+      "id": "prod_00005",
+      "field_path": "price.base",
+      "before": 25.2,
+      "after": 27.72
+    },
+    {
+      "entity": "product",
+      "id": "prod_00006",
+      "field_path": "price.base",
+      "before": 54.66,
+      "after": 60.13
+    },
+    {
+      "entity": "product",
+      "id": "prod_00007",
+      "field_path": "price.base",
+      "before": 80.51,
+      "after": 88.56
+    },
+    {
+      "entity": "product",
+      "id": "prod_00008",
+      "field_path": "price.base",
+      "before": 73.27,
+      "after": 80.6
+    },
+    {
+      "entity": "product",
+      "id": "prod_00009",
+      "field_path": "price.base",
+      "before": 75.32,
+      "after": 82.85
+    },
+    {
+      "entity": "product",
+      "id": "prod_00010",
+      "field_path": "price.base",
+      "before": 44.62,
+      "after": 49.08
+    },
+    {
+      "entity": "product",
+      "id": "prod_00011",
+      "field_path": "price.base",
+      "before": 565.64,
+      "after": 622.2
+    },
+    {
+      "entity": "product",
+      "id": "prod_00012",
+      "field_path": "price.base",
+      "before": 89.17,
+      "after": 98.09
+    },
+    {
+      "entity": "product",
+      "id": "prod_00013",
+      "field_path": "price.base",
+      "before": 55.62,
+      "after": 61.18
+    },
+    {
+      "entity": "product",
+      "id": "prod_00014",
+      "field_path": "price.base",
+      "before": 58.68,
+      "after": 64.55
+    },
+    {
+      "entity": "product",
+      "id": "prod_00015",
+      "field_path": "price.base",
+      "before": 70.94,
+      "after": 78.03
+    },
+    {
+      "entity": "product",
+      "id": "prod_00016",
+      "field_path": "price.base",
+      "before": 291.98,
+      "after": 321.18
+    },
+    {
+      "entity": "product",
+      "id": "prod_00017",
+      "field_path": "price.base",
+      "before": 34.33,
+      "after": 37.76
+    },
+    {
+      "entity": "product",
+      "id": "prod_00018",
+      "field_path": "price.base",
+      "before": 132.78,
+      "after": 146.06
+    },
+    {
+      "entity": "product",
+      "id": "prod_00019",
+      "field_path": "price.base",
+      "before": 24.88,
+      "after": 27.37
+    },
+    {
+      "entity": "product",
+      "id": "prod_00020",
+      "field_path": "price.base",
+      "before": 52.38,
+      "after": 57.62
+    },
+    {
+      "entity": "product",
+      "id": "prod_00021",
+      "field_path": "price.base",
+      "before": 22.71,
+      "after": 24.98
+    },
+    {
+      "entity": "product",
+      "id": "prod_00022",
+      "field_path": "price.base",
+      "before": 35.14,
+      "after": 38.65
+    },
+    {
+      "entity": "product",
+      "id": "prod_00023",
+      "field_path": "price.base",
+      "before": 72.52,
+      "after": 79.77
+    },
+    {
+      "entity": "product",
+      "id": "prod_00024",
+      "field_path": "price.base",
+      "before": 13.03,
+      "after": 14.33
+    },
+    {
+      "entity": "product",
+      "id": "prod_00025",
+      "field_path": "price.base",
+      "before": 48.35,
+      "after": 53.19
+    },
+    {
+      "entity": "product",
+      "id": "prod_00026",
+      "field_path": "price.base",
+      "before": 27.67,
+      "after": 30.44
+    },
+    {
+      "entity": "product",
+      "id": "prod_00027",
+      "field_path": "price.base",
+      "before": 29.63,
+      "after": 32.59
+    },
+    {
+      "entity": "product",
+      "id": "prod_00028",
+      "field_path": "price.base",
+      "before": 22.0,
+      "after": 24.2
+    },
+    {
+      "entity": "product",
+      "id": "prod_00029",
+      "field_path": "price.base",
+      "before": 33.98,
+      "after": 37.38
+    },
+    {
+      "entity": "product",
+      "id": "prod_00030",
+      "field_path": "price.base",
+      "before": 64.58,
+      "after": 71.04
+    },
+    {
+      "entity": "product",
+      "id": "prod_00031",
+      "field_path": "price.base",
+      "before": 28.74,
+      "after": 31.61
+    },
+    {
+      "entity": "product",
+      "id": "prod_00032",
+      "field_path": "price.base",
+      "before": 36.02,
+      "after": 39.62
+    },
+    {
+      "entity": "product",
+      "id": "prod_00033",
+      "field_path": "price.base",
+      "before": 61.47,
+      "after": 67.62
+    },
+    {
+      "entity": "product",
+      "id": "prod_00034",
+      "field_path": "price.base",
+      "before": 32.11,
+      "after": 35.32
+    },
+    {
+      "entity": "product",
+      "id": "prod_00035",
+      "field_path": "price.base",
+      "before": 133.46,
+      "after": 146.81
+    },
+    {
+      "entity": "product",
+      "id": "prod_00036",
+      "field_path": "price.base",
+      "before": 44.32,
+      "after": 48.75
+    },
+    {
+      "entity": "product",
+      "id": "prod_00037",
+      "field_path": "price.base",
+      "before": 50.72,
+      "after": 55.79
+    },
+    {
+      "entity": "product",
+      "id": "prod_00038",
+      "field_path": "price.base",
+      "before": 72.13,
+      "after": 79.34
+    },
+    {
+      "entity": "product",
+      "id": "prod_00039",
+      "field_path": "price.base",
+      "before": 180.01,
+      "after": 198.01
+    },
+    {
+      "entity": "product",
+      "id": "prod_00040",
+      "field_path": "price.base",
+      "before": 113.52,
+      "after": 124.87
+    },
+    {
+      "entity": "product",
+      "id": "prod_00041",
+      "field_path": "price.base",
+      "before": 77.04,
+      "after": 84.74
+    },
+    {
+      "entity": "product",
+      "id": "prod_00042",
+      "field_path": "price.base",
+      "before": 13.79,
+      "after": 15.17
+    },
+    {
+      "entity": "product",
+      "id": "prod_00043",
+      "field_path": "price.base",
+      "before": 92.39,
+      "after": 101.63
+    },
+    {
+      "entity": "product",
+      "id": "prod_00044",
+      "field_path": "price.base",
+      "before": 59.79,
+      "after": 65.77
+    },
+    {
+      "entity": "product",
+      "id": "prod_00045",
+      "field_path": "price.base",
+      "before": 324.54,
+      "after": 356.99
+    },
+    {
+      "entity": "product",
+      "id": "prod_00046",
+      "field_path": "price.base",
+      "before": 126.67,
+      "after": 139.34
+    },
+    {
+      "entity": "product",
+      "id": "prod_00047",
+      "field_path": "price.base",
+      "before": 14.41,
+      "after": 15.85
+    },
+    {
+      "entity": "product",
+      "id": "prod_00048",
+      "field_path": "price.base",
+      "before": 151.88,
+      "after": 167.07
+    },
+    {
+      "entity": "product",
+      "id": "prod_00049",
+      "field_path": "price.base",
+      "before": 83.32,
+      "after": 91.65
+    },
+    {
+      "entity": "product",
+      "id": "prod_00050",
+      "field_path": "price.base",
+      "before": 34.23,
+      "after": 37.65
+    },
+    {
+      "entity": "product",
+      "id": "prod_00051",
+      "field_path": "price.base",
+      "before": 15.95,
+      "after": 17.55
+    },
+    {
+      "entity": "product",
+      "id": "prod_00052",
+      "field_path": "price.base",
+      "before": 70.16,
+      "after": 77.18
+    },
+    {
+      "entity": "product",
+      "id": "prod_00053",
+      "field_path": "price.base",
+      "before": 86.76,
+      "after": 95.44
+    },
+    {
+      "entity": "product",
+      "id": "prod_00054",
+      "field_path": "price.base",
+      "before": 47.01,
+      "after": 51.71
+    },
+    {
+      "entity": "product",
+      "id": "prod_00055",
+      "field_path": "price.base",
+      "before": 137.8,
+      "after": 151.58
+    },
+    {
+      "entity": "product",
+      "id": "prod_00056",
+      "field_path": "price.base",
+      "before": 84.25,
+      "after": 92.68
+    },
+    {
+      "entity": "product",
+      "id": "prod_00057",
+      "field_path": "price.base",
+      "before": 105.45,
+      "after": 116.0
+    },
+    {
+      "entity": "product",
+      "id": "prod_00058",
+      "field_path": "price.base",
+      "before": 94.87,
+      "after": 104.36
+    },
+    {
+      "entity": "product",
+      "id": "prod_00059",
+      "field_path": "price.base",
+      "before": 83.69,
+      "after": 92.06
+    },
+    {
+      "entity": "product",
+      "id": "prod_00060",
+      "field_path": "price.base",
+      "before": 53.48,
+      "after": 58.83
+    },
+    {
+      "entity": "product",
+      "id": "prod_00061",
+      "field_path": "price.base",
+      "before": 105.99,
+      "after": 116.59
+    },
+    {
+      "entity": "product",
+      "id": "prod_00062",
+      "field_path": "price.base",
+      "before": 96.89,
+      "after": 106.58
+    },
+    {
+      "entity": "product",
+      "id": "prod_00063",
+      "field_path": "price.base",
+      "before": 68.07,
+      "after": 74.88
+    },
+    {
+      "entity": "product",
+      "id": "prod_00064",
+      "field_path": "price.base",
+      "before": 22.61,
+      "after": 24.87
+    },
+    {
+      "entity": "product",
+      "id": "prod_00065",
+      "field_path": "price.base",
+      "before": 58.32,
+      "after": 64.15
+    },
+    {
+      "entity": "product",
+      "id": "prod_00066",
+      "field_path": "price.base",
+      "before": 33.46,
+      "after": 36.81
+    },
+    {
+      "entity": "product",
+      "id": "prod_00067",
+      "field_path": "price.base",
+      "before": 34.7,
+      "after": 38.17
+    },
+    {
+      "entity": "product",
+      "id": "prod_00068",
+      "field_path": "price.base",
+      "before": 24.1,
+      "after": 26.51
+    },
+    {
+      "entity": "product",
+      "id": "prod_00069",
+      "field_path": "price.base",
+      "before": 49.08,
+      "after": 53.99
+    },
+    {
+      "entity": "product",
+      "id": "prod_00070",
+      "field_path": "price.base",
+      "before": 28.72,
+      "after": 31.59
+    },
+    {
+      "entity": "product",
+      "id": "prod_00071",
+      "field_path": "price.base",
+      "before": 97.61,
+      "after": 107.37
+    },
+    {
+      "entity": "product",
+      "id": "prod_00072",
+      "field_path": "price.base",
+      "before": 136.05,
+      "after": 149.66
+    },
+    {
+      "entity": "product",
+      "id": "prod_00073",
+      "field_path": "price.base",
+      "before": 43.97,
+      "after": 48.37
+    },
+    {
+      "entity": "product",
+      "id": "prod_00074",
+      "field_path": "price.base",
+      "before": 12.84,
+      "after": 14.12
+    },
+    {
+      "entity": "product",
+      "id": "prod_00075",
+      "field_path": "price.base",
+      "before": 354.02,
+      "after": 389.42
+    },
+    {
+      "entity": "product",
+      "id": "prod_00076",
+      "field_path": "price.base",
+      "before": 73.05,
+      "after": 80.36
+    },
+    {
+      "entity": "product",
+      "id": "prod_00077",
+      "field_path": "price.base",
+      "before": 132.89,
+      "after": 146.18
+    },
+    {
+      "entity": "product",
+      "id": "prod_00078",
+      "field_path": "price.base",
+      "before": 183.21,
+      "after": 201.53
+    },
+    {
+      "entity": "product",
+      "id": "prod_00079",
+      "field_path": "price.base",
+      "before": 49.59,
+      "after": 54.55
+    },
+    {
+      "entity": "product",
+      "id": "prod_00080",
+      "field_path": "price.base",
+      "before": 64.04,
+      "after": 70.44
+    },
+    {
+      "entity": "product",
+      "id": "prod_00081",
+      "field_path": "price.base",
+      "before": 26.66,
+      "after": 29.33
+    },
+    {
+      "entity": "product",
+      "id": "prod_00082",
+      "field_path": "price.base",
+      "before": 19.0,
+      "after": 20.9
+    },
+    {
+      "entity": "product",
+      "id": "prod_00083",
+      "field_path": "price.base",
+      "before": 39.4,
+      "after": 43.34
+    },
+    {
+      "entity": "product",
+      "id": "prod_00084",
+      "field_path": "price.base",
+      "before": 81.43,
+      "after": 89.57
+    },
+    {
+      "entity": "product",
+      "id": "prod_00085",
+      "field_path": "price.base",
+      "before": 97.04,
+      "after": 106.74
+    },
+    {
+      "entity": "product",
+      "id": "prod_00086",
+      "field_path": "price.base",
+      "before": 41.26,
+      "after": 45.39
+    },
+    {
+      "entity": "product",
+      "id": "prod_00087",
+      "field_path": "price.base",
+      "before": 110.83,
+      "after": 121.91
+    },
+    {
+      "entity": "product",
+      "id": "prod_00088",
+      "field_path": "price.base",
+      "before": 40.4,
+      "after": 44.44
+    },
+    {
+      "entity": "product",
+      "id": "prod_00089",
+      "field_path": "price.base",
+      "before": 53.78,
+      "after": 59.16
+    },
+    {
+      "entity": "product",
+      "id": "prod_00090",
+      "field_path": "price.base",
+      "before": 44.44,
+      "after": 48.88
+    },
+    {
+      "entity": "product",
+      "id": "prod_00091",
+      "field_path": "price.base",
+      "before": 36.12,
+      "after": 39.73
+    },
+    {
+      "entity": "product",
+      "id": "prod_00092",
+      "field_path": "price.base",
+      "before": 83.28,
+      "after": 91.61
+    },
+    {
+      "entity": "product",
+      "id": "prod_00093",
+      "field_path": "price.base",
+      "before": 17.82,
+      "after": 19.6
+    },
+    {
+      "entity": "product",
+      "id": "prod_00094",
+      "field_path": "price.base",
+      "before": 128.94,
+      "after": 141.83
+    },
+    {
+      "entity": "product",
+      "id": "prod_00095",
+      "field_path": "price.base",
+      "before": 74.94,
+      "after": 82.43
+    },
+    {
+      "entity": "product",
+      "id": "prod_00096",
+      "field_path": "price.base",
+      "before": 114.0,
+      "after": 125.4
+    },
+    {
+      "entity": "product",
+      "id": "prod_00097",
+      "field_path": "price.base",
+      "before": 17.14,
+      "after": 18.85
+    },
+    {
+      "entity": "product",
+      "id": "prod_00098",
+      "field_path": "price.base",
+      "before": 29.97,
+      "after": 32.97
+    },
+    {
+      "entity": "product",
+      "id": "prod_00099",
+      "field_path": "price.base",
+      "before": 791.18,
+      "after": 870.3
+    },
+    {
+      "entity": "product",
+      "id": "prod_00100",
+      "field_path": "price.base",
+      "before": 117.81,
+      "after": 129.59
+    },
+    {
+      "entity": "product",
+      "id": "prod_00101",
+      "field_path": "price.base",
+      "before": 104.57,
+      "after": 115.03
+    },
+    {
+      "entity": "product",
+      "id": "prod_00102",
+      "field_path": "price.base",
+      "before": 586.94,
+      "after": 645.63
+    },
+    {
+      "entity": "product",
+      "id": "prod_00103",
+      "field_path": "price.base",
+      "before": 52.91,
+      "after": 58.2
+    },
+    {
+      "entity": "product",
+      "id": "prod_00104",
+      "field_path": "price.base",
+      "before": 38.86,
+      "after": 42.75
+    },
+    {
+      "entity": "product",
+      "id": "prod_00105",
+      "field_path": "price.base",
+      "before": 30.92,
+      "after": 34.01
+    },
+    {
+      "entity": "product",
+      "id": "prod_00106",
+      "field_path": "price.base",
+      "before": 22.63,
+      "after": 24.89
+    },
+    {
+      "entity": "product",
+      "id": "prod_00107",
+      "field_path": "price.base",
+      "before": 16.62,
+      "after": 18.28
+    },
+    {
+      "entity": "product",
+      "id": "prod_00108",
+      "field_path": "price.base",
+      "before": 108.67,
+      "after": 119.54
+    },
+    {
+      "entity": "product",
+      "id": "prod_00109",
+      "field_path": "price.base",
+      "before": 352.21,
+      "after": 387.43
+    },
+    {
+      "entity": "product",
+      "id": "prod_00110",
+      "field_path": "price.base",
+      "before": 45.36,
+      "after": 49.9
+    },
+    {
+      "entity": "product",
+      "id": "prod_00111",
+      "field_path": "price.base",
+      "before": 76.2,
+      "after": 83.82
+    },
+    {
+      "entity": "product",
+      "id": "prod_00112",
+      "field_path": "price.base",
+      "before": 32.15,
+      "after": 35.37
+    },
+    {
+      "entity": "product",
+      "id": "prod_00113",
+      "field_path": "price.base",
+      "before": 13.24,
+      "after": 14.56
+    },
+    {
+      "entity": "product",
+      "id": "prod_00114",
+      "field_path": "price.base",
+      "before": 64.1,
+      "after": 70.51
+    },
+    {
+      "entity": "product",
+      "id": "prod_00115",
+      "field_path": "price.base",
+      "before": 41.23,
+      "after": 45.35
+    },
+    {
+      "entity": "product",
+      "id": "prod_00116",
+      "field_path": "price.base",
+      "before": 49.96,
+      "after": 54.96
+    },
+    {
+      "entity": "product",
+      "id": "prod_00117",
+      "field_path": "price.base",
+      "before": 43.05,
+      "after": 47.36
+    },
+    {
+      "entity": "product",
+      "id": "prod_00118",
+      "field_path": "price.base",
+      "before": 17.98,
+      "after": 19.78
+    },
+    {
+      "entity": "product",
+      "id": "prod_00119",
+      "field_path": "price.base",
+      "before": 13.74,
+      "after": 15.11
+    },
+    {
+      "entity": "product",
+      "id": "prod_00120",
+      "field_path": "price.base",
+      "before": 96.5,
+      "after": 106.15
+    },
+    {
+      "entity": "product",
+      "id": "prod_00121",
+      "field_path": "price.base",
+      "before": 52.83,
+      "after": 58.11
+    },
+    {
+      "entity": "product",
+      "id": "prod_00122",
+      "field_path": "price.base",
+      "before": 234.03,
+      "after": 257.43
+    },
+    {
+      "entity": "product",
+      "id": "prod_00123",
+      "field_path": "price.base",
+      "before": 43.85,
+      "after": 48.24
+    },
+    {
+      "entity": "product",
+      "id": "prod_00124",
+      "field_path": "price.base",
+      "before": 40.33,
+      "after": 44.36
+    },
+    {
+      "entity": "product",
+      "id": "prod_00125",
+      "field_path": "price.base",
+      "before": 58.63,
+      "after": 64.49
+    },
+    {
+      "entity": "product",
+      "id": "prod_00126",
+      "field_path": "price.base",
+      "before": 133.98,
+      "after": 147.38
+    },
+    {
+      "entity": "product",
+      "id": "prod_00127",
+      "field_path": "price.base",
+      "before": 46.16,
+      "after": 50.78
+    },
+    {
+      "entity": "product",
+      "id": "prod_00128",
+      "field_path": "price.base",
+      "before": 19.28,
+      "after": 21.21
+    },
+    {
+      "entity": "product",
+      "id": "prod_00129",
+      "field_path": "price.base",
+      "before": 282.56,
+      "after": 310.82
+    },
+    {
+      "entity": "product",
+      "id": "prod_00130",
+      "field_path": "price.base",
+      "before": 58.39,
+      "after": 64.23
+    },
+    {
+      "entity": "product",
+      "id": "prod_00131",
+      "field_path": "price.base",
+      "before": 75.99,
+      "after": 83.59
+    },
+    {
+      "entity": "product",
+      "id": "prod_00132",
+      "field_path": "price.base",
+      "before": 70.41,
+      "after": 77.45
+    },
+    {
+      "entity": "product",
+      "id": "prod_00133",
+      "field_path": "price.base",
+      "before": 25.24,
+      "after": 27.76
+    },
+    {
+      "entity": "product",
+      "id": "prod_00134",
+      "field_path": "price.base",
+      "before": 24.68,
+      "after": 27.15
+    },
+    {
+      "entity": "product",
+      "id": "prod_00135",
+      "field_path": "price.base",
+      "before": 61.19,
+      "after": 67.31
+    },
+    {
+      "entity": "product",
+      "id": "prod_00136",
+      "field_path": "price.base",
+      "before": 19.77,
+      "after": 21.75
+    },
+    {
+      "entity": "product",
+      "id": "prod_00137",
+      "field_path": "price.base",
+      "before": 271.09,
+      "after": 298.2
+    },
+    {
+      "entity": "product",
+      "id": "prod_00138",
+      "field_path": "price.base",
+      "before": 85.28,
+      "after": 93.81
+    },
+    {
+      "entity": "product",
+      "id": "prod_00139",
+      "field_path": "price.base",
+      "before": 173.26,
+      "after": 190.59
+    },
+    {
+      "entity": "product",
+      "id": "prod_00140",
+      "field_path": "price.base",
+      "before": 100.57,
+      "after": 110.63
+    },
+    {
+      "entity": "product",
+      "id": "prod_00141",
+      "field_path": "price.base",
+      "before": 225.61,
+      "after": 248.17
+    },
+    {
+      "entity": "product",
+      "id": "prod_00142",
+      "field_path": "price.base",
+      "before": 140.78,
+      "after": 154.86
+    },
+    {
+      "entity": "product",
+      "id": "prod_00143",
+      "field_path": "price.base",
+      "before": 41.06,
+      "after": 45.17
+    },
+    {
+      "entity": "product",
+      "id": "prod_00144",
+      "field_path": "price.base",
+      "before": 118.42,
+      "after": 130.26
+    },
+    {
+      "entity": "product",
+      "id": "prod_00145",
+      "field_path": "price.base",
+      "before": 47.83,
+      "after": 52.61
+    },
+    {
+      "entity": "product",
+      "id": "prod_00146",
+      "field_path": "price.base",
+      "before": 34.99,
+      "after": 38.49
+    },
+    {
+      "entity": "product",
+      "id": "prod_00147",
+      "field_path": "price.base",
+      "before": 99.31,
+      "after": 109.24
+    },
+    {
+      "entity": "product",
+      "id": "prod_00148",
+      "field_path": "price.base",
+      "before": 91.75,
+      "after": 100.93
+    },
+    {
+      "entity": "product",
+      "id": "prod_00149",
+      "field_path": "price.base",
+      "before": 40.46,
+      "after": 44.51
+    },
+    {
+      "entity": "product",
+      "id": "prod_00150",
+      "field_path": "price.base",
+      "before": 73.79,
+      "after": 81.17
+    },
+    {
+      "entity": "product",
+      "id": "prod_00151",
+      "field_path": "price.base",
+      "before": 229.08,
+      "after": 251.99
+    },
+    {
+      "entity": "product",
+      "id": "prod_00152",
+      "field_path": "price.base",
+      "before": 68.14,
+      "after": 74.95
+    },
+    {
+      "entity": "product",
+      "id": "prod_00153",
+      "field_path": "price.base",
+      "before": 21.42,
+      "after": 23.56
+    },
+    {
+      "entity": "product",
+      "id": "prod_00154",
+      "field_path": "price.base",
+      "before": 62.41,
+      "after": 68.65
+    },
+    {
+      "entity": "product",
+      "id": "prod_00155",
+      "field_path": "price.base",
+      "before": 39.47,
+      "after": 43.42
+    },
+    {
+      "entity": "product",
+      "id": "prod_00156",
+      "field_path": "price.base",
+      "before": 76.86,
+      "after": 84.55
+    },
+    {
+      "entity": "product",
+      "id": "prod_00157",
+      "field_path": "price.base",
+      "before": 111.2,
+      "after": 122.32
+    },
+    {
+      "entity": "product",
+      "id": "prod_00158",
+      "field_path": "price.base",
+      "before": 13.42,
+      "after": 14.76
+    },
+    {
+      "entity": "product",
+      "id": "prod_00159",
+      "field_path": "price.base",
+      "before": 41.72,
+      "after": 45.89
+    },
+    {
+      "entity": "product",
+      "id": "prod_00160",
+      "field_path": "price.base",
+      "before": 21.37,
+      "after": 23.51
+    },
+    {
+      "entity": "product",
+      "id": "prod_00161",
+      "field_path": "price.base",
+      "before": 103.54,
+      "after": 113.89
+    },
+    {
+      "entity": "product",
+      "id": "prod_00162",
+      "field_path": "price.base",
+      "before": 44.54,
+      "after": 48.99
+    },
+    {
+      "entity": "product",
+      "id": "prod_00163",
+      "field_path": "price.base",
+      "before": 107.94,
+      "after": 118.73
+    },
+    {
+      "entity": "product",
+      "id": "prod_00164",
+      "field_path": "price.base",
+      "before": 33.39,
+      "after": 36.73
+    },
+    {
+      "entity": "product",
+      "id": "prod_00165",
+      "field_path": "price.base",
+      "before": 73.6,
+      "after": 80.96
+    },
+    {
+      "entity": "product",
+      "id": "prod_00166",
+      "field_path": "price.base",
+      "before": 61.34,
+      "after": 67.47
+    },
+    {
+      "entity": "product",
+      "id": "prod_00167",
+      "field_path": "price.base",
+      "before": 37.25,
+      "after": 40.98
+    },
+    {
+      "entity": "product",
+      "id": "prod_00168",
+      "field_path": "price.base",
+      "before": 109.43,
+      "after": 120.37
+    },
+    {
+      "entity": "product",
+      "id": "prod_00169",
+      "field_path": "price.base",
+      "before": 27.3,
+      "after": 30.03
+    },
+    {
+      "entity": "product",
+      "id": "prod_00170",
+      "field_path": "price.base",
+      "before": 49.11,
+      "after": 54.02
+    },
+    {
+      "entity": "product",
+      "id": "prod_00171",
+      "field_path": "price.base",
+      "before": 62.67,
+      "after": 68.94
+    },
+    {
+      "entity": "product",
+      "id": "prod_00172",
+      "field_path": "price.base",
+      "before": 94.54,
+      "after": 103.99
+    },
+    {
+      "entity": "product",
+      "id": "prod_00173",
+      "field_path": "price.base",
+      "before": 143.84,
+      "after": 158.22
+    },
+    {
+      "entity": "product",
+      "id": "prod_00174",
+      "field_path": "price.base",
+      "before": 106.6,
+      "after": 117.26
+    },
+    {
+      "entity": "product",
+      "id": "prod_00175",
+      "field_path": "price.base",
+      "before": 112.15,
+      "after": 123.37
+    },
+    {
+      "entity": "product",
+      "id": "prod_00176",
+      "field_path": "price.base",
+      "before": 43.9,
+      "after": 48.29
+    },
+    {
+      "entity": "product",
+      "id": "prod_00177",
+      "field_path": "price.base",
+      "before": 35.3,
+      "after": 38.83
+    },
+    {
+      "entity": "product",
+      "id": "prod_00178",
+      "field_path": "price.base",
+      "before": 321.18,
+      "after": 353.3
+    },
+    {
+      "entity": "product",
+      "id": "prod_00179",
+      "field_path": "price.base",
+      "before": 17.28,
+      "after": 19.01
+    },
+    {
+      "entity": "product",
+      "id": "prod_00180",
+      "field_path": "price.base",
+      "before": 62.38,
+      "after": 68.62
+    },
+    {
+      "entity": "product",
+      "id": "prod_00181",
+      "field_path": "price.base",
+      "before": 14.91,
+      "after": 16.4
+    },
+    {
+      "entity": "product",
+      "id": "prod_00182",
+      "field_path": "price.base",
+      "before": 25.96,
+      "after": 28.56
+    },
+    {
+      "entity": "product",
+      "id": "prod_00183",
+      "field_path": "price.base",
+      "before": 36.27,
+      "after": 39.9
+    },
+    {
+      "entity": "product",
+      "id": "prod_00184",
+      "field_path": "price.base",
+      "before": 34.62,
+      "after": 38.08
+    },
+    {
+      "entity": "product",
+      "id": "prod_00185",
+      "field_path": "price.base",
+      "before": 108.91,
+      "after": 119.8
+    },
+    {
+      "entity": "product",
+      "id": "prod_00186",
+      "field_path": "price.base",
+      "before": 287.99,
+      "after": 316.79
+    },
+    {
+      "entity": "product",
+      "id": "prod_00187",
+      "field_path": "price.base",
+      "before": 58.51,
+      "after": 64.36
+    },
+    {
+      "entity": "product",
+      "id": "prod_00188",
+      "field_path": "price.base",
+      "before": 120.98,
+      "after": 133.08
+    },
+    {
+      "entity": "product",
+      "id": "prod_00189",
+      "field_path": "price.base",
+      "before": 253.03,
+      "after": 278.33
+    },
+    {
+      "entity": "product",
+      "id": "prod_00190",
+      "field_path": "price.base",
+      "before": 78.02,
+      "after": 85.82
+    },
+    {
+      "entity": "product",
+      "id": "prod_00191",
+      "field_path": "price.base",
+      "before": 83.07,
+      "after": 91.38
+    },
+    {
+      "entity": "product",
+      "id": "prod_00192",
+      "field_path": "price.base",
+      "before": 37.3,
+      "after": 41.03
+    },
+    {
+      "entity": "product",
+      "id": "prod_00193",
+      "field_path": "price.base",
+      "before": 104.02,
+      "after": 114.42
+    },
+    {
+      "entity": "product",
+      "id": "prod_00194",
+      "field_path": "price.base",
+      "before": 30.55,
+      "after": 33.61
+    },
+    {
+      "entity": "product",
+      "id": "prod_00195",
+      "field_path": "price.base",
+      "before": 64.19,
+      "after": 70.61
+    },
+    {
+      "entity": "product",
+      "id": "prod_00196",
+      "field_path": "price.base",
+      "before": 12.67,
+      "after": 13.94
+    },
+    {
+      "entity": "product",
+      "id": "prod_00197",
+      "field_path": "price.base",
+      "before": 222.79,
+      "after": 245.07
+    },
+    {
+      "entity": "product",
+      "id": "prod_00198",
+      "field_path": "price.base",
+      "before": 43.19,
+      "after": 47.51
+    },
+    {
+      "entity": "product",
+      "id": "prod_00199",
+      "field_path": "price.base",
+      "before": 202.5,
+      "after": 222.75
+    },
+    {
+      "entity": "product",
+      "id": "prod_00200",
+      "field_path": "price.base",
+      "before": 43.54,
+      "after": 47.89
+    },
+    {
+      "entity": "product",
+      "id": "prod_00201",
+      "field_path": "price.base",
+      "before": 23.12,
+      "after": 25.43
+    },
+    {
+      "entity": "product",
+      "id": "prod_00202",
+      "field_path": "price.base",
+      "before": 294.62,
+      "after": 324.08
+    },
+    {
+      "entity": "product",
+      "id": "prod_00203",
+      "field_path": "price.base",
+      "before": 21.2,
+      "after": 23.32
+    },
+    {
+      "entity": "product",
+      "id": "prod_00204",
+      "field_path": "price.base",
+      "before": 60.66,
+      "after": 66.73
+    },
+    {
+      "entity": "product",
+      "id": "prod_00205",
+      "field_path": "price.base",
+      "before": 41.8,
+      "after": 45.98
+    },
+    {
+      "entity": "product",
+      "id": "prod_00206",
+      "field_path": "price.base",
+      "before": 80.0,
+      "after": 88.0
+    },
+    {
+      "entity": "product",
+      "id": "prod_00207",
+      "field_path": "price.base",
+      "before": 70.96,
+      "after": 78.06
+    },
+    {
+      "entity": "product",
+      "id": "prod_00208",
+      "field_path": "price.base",
+      "before": 30.52,
+      "after": 33.57
+    },
+    {
+      "entity": "product",
+      "id": "prod_00209",
+      "field_path": "price.base",
+      "before": 578.81,
+      "after": 636.69
+    },
+    {
+      "entity": "product",
+      "id": "prod_00210",
+      "field_path": "price.base",
+      "before": 80.84,
+      "after": 88.92
+    },
+    {
+      "entity": "product",
+      "id": "prod_00211",
+      "field_path": "price.base",
+      "before": 74.02,
+      "after": 81.42
+    },
+    {
+      "entity": "product",
+      "id": "prod_00212",
+      "field_path": "price.base",
+      "before": 51.87,
+      "after": 57.06
+    },
+    {
+      "entity": "product",
+      "id": "prod_00213",
+      "field_path": "price.base",
+      "before": 143.45,
+      "after": 157.79
+    },
+    {
+      "entity": "product",
+      "id": "prod_00214",
+      "field_path": "price.base",
+      "before": 26.57,
+      "after": 29.23
+    },
+    {
+      "entity": "product",
+      "id": "prod_00215",
+      "field_path": "price.base",
+      "before": 46.41,
+      "after": 51.05
+    },
+    {
+      "entity": "product",
+      "id": "prod_00216",
+      "field_path": "price.base",
+      "before": 68.82,
+      "after": 75.7
+    },
+    {
+      "entity": "product",
+      "id": "prod_00217",
+      "field_path": "price.base",
+      "before": 50.02,
+      "after": 55.02
+    },
+    {
+      "entity": "product",
+      "id": "prod_00218",
+      "field_path": "price.base",
+      "before": 48.34,
+      "after": 53.17
+    },
+    {
+      "entity": "product",
+      "id": "prod_00219",
+      "field_path": "price.base",
+      "before": 119.05,
+      "after": 130.96
+    },
+    {
+      "entity": "product",
+      "id": "prod_00220",
+      "field_path": "price.base",
+      "before": 64.0,
+      "after": 70.4
+    },
+    {
+      "entity": "product",
+      "id": "prod_00221",
+      "field_path": "price.base",
+      "before": 125.48,
+      "after": 138.03
+    },
+    {
+      "entity": "product",
+      "id": "prod_00222",
+      "field_path": "price.base",
+      "before": 135.02,
+      "after": 148.52
+    },
+    {
+      "entity": "product",
+      "id": "prod_00223",
+      "field_path": "price.base",
+      "before": 28.82,
+      "after": 31.7
+    },
+    {
+      "entity": "product",
+      "id": "prod_00224",
+      "field_path": "price.base",
+      "before": 21.01,
+      "after": 23.11
+    },
+    {
+      "entity": "product",
+      "id": "prod_00225",
+      "field_path": "price.base",
+      "before": 43.8,
+      "after": 48.18
+    },
+    {
+      "entity": "product",
+      "id": "prod_00226",
+      "field_path": "price.base",
+      "before": 125.47,
+      "after": 138.02
+    },
+    {
+      "entity": "product",
+      "id": "prod_00227",
+      "field_path": "price.base",
+      "before": 143.73,
+      "after": 158.1
+    },
+    {
+      "entity": "product",
+      "id": "prod_00228",
+      "field_path": "price.base",
+      "before": 660.9,
+      "after": 726.99
+    },
+    {
+      "entity": "product",
+      "id": "prod_00229",
+      "field_path": "price.base",
+      "before": 35.94,
+      "after": 39.53
+    },
+    {
+      "entity": "product",
+      "id": "prod_00230",
+      "field_path": "price.base",
+      "before": 43.82,
+      "after": 48.2
+    },
+    {
+      "entity": "product",
+      "id": "prod_00231",
+      "field_path": "price.base",
+      "before": 128.89,
+      "after": 141.78
+    },
+    {
+      "entity": "product",
+      "id": "prod_00232",
+      "field_path": "price.base",
+      "before": 94.71,
+      "after": 104.18
+    },
+    {
+      "entity": "product",
+      "id": "prod_00233",
+      "field_path": "price.base",
+      "before": 79.36,
+      "after": 87.3
+    },
+    {
+      "entity": "product",
+      "id": "prod_00234",
+      "field_path": "price.base",
+      "before": 39.88,
+      "after": 43.87
+    },
+    {
+      "entity": "product",
+      "id": "prod_00235",
+      "field_path": "price.base",
+      "before": 34.23,
+      "after": 37.65
+    },
+    {
+      "entity": "product",
+      "id": "prod_00236",
+      "field_path": "price.base",
+      "before": 82.14,
+      "after": 90.35
+    },
+    {
+      "entity": "product",
+      "id": "prod_00237",
+      "field_path": "price.base",
+      "before": 31.14,
+      "after": 34.25
+    },
+    {
+      "entity": "product",
+      "id": "prod_00238",
+      "field_path": "price.base",
+      "before": 45.04,
+      "after": 49.54
+    },
+    {
+      "entity": "product",
+      "id": "prod_00239",
+      "field_path": "price.base",
+      "before": 45.09,
+      "after": 49.6
+    },
+    {
+      "entity": "product",
+      "id": "prod_00240",
+      "field_path": "price.base",
+      "before": 41.18,
+      "after": 45.3
+    },
+    {
+      "entity": "product",
+      "id": "prod_00241",
+      "field_path": "price.base",
+      "before": 149.52,
+      "after": 164.47
+    },
+    {
+      "entity": "product",
+      "id": "prod_00242",
+      "field_path": "price.base",
+      "before": 127.63,
+      "after": 140.39
+    },
+    {
+      "entity": "product",
+      "id": "prod_00243",
+      "field_path": "price.base",
+      "before": 30.94,
+      "after": 34.03
+    },
+    {
+      "entity": "product",
+      "id": "prod_00244",
+      "field_path": "price.base",
+      "before": 52.15,
+      "after": 57.37
+    },
+    {
+      "entity": "product",
+      "id": "prod_00245",
+      "field_path": "price.base",
+      "before": 82.13,
+      "after": 90.34
+    },
+    {
+      "entity": "product",
+      "id": "prod_00246",
+      "field_path": "price.base",
+      "before": 36.41,
+      "after": 40.05
+    },
+    {
+      "entity": "product",
+      "id": "prod_00247",
+      "field_path": "price.base",
+      "before": 28.77,
+      "after": 31.65
+    },
+    {
+      "entity": "product",
+      "id": "prod_00248",
+      "field_path": "price.base",
+      "before": 114.37,
+      "after": 125.81
+    },
+    {
+      "entity": "product",
+      "id": "prod_00249",
+      "field_path": "price.base",
+      "before": 54.88,
+      "after": 60.37
+    },
+    {
+      "entity": "product",
+      "id": "prod_00250",
+      "field_path": "price.base",
+      "before": 50.7,
+      "after": 55.77
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "run_id": "20260408_015005_ai_将所有耳机商品的_SEO_标题更新，加上'免费配送'字样",
+  "mode": "ai",
+  "label": "将所有耳机商品的 SEO 标题更新，加上'免费配送'字样",
+  "timestamp": "20260408_015005",
+  "changed_count": 6,
+  "changes": [
+    {
+      "entity": "product",
+      "id": "prod_00036",
+      "field_path": "seo.title",
+      "before": "Bluetooth Earbuds | ElectroBazaar",
+      "after": "Bluetooth Earbuds | ElectroBazaar 免费配送"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00162",
+      "field_path": "seo.title",
+      "before": "Bluetooth Earbuds | ElectroBazaar",
+      "after": "Bluetooth Earbuds | ElectroBazaar 免费配送"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00198",
+      "field_path": "seo.title",
+      "before": "Bluetooth Earbuds | ElectroBazaar",
+      "after": "Bluetooth Earbuds | ElectroBazaar 免费配送"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00217",
+      "field_path": "seo.title",
+      "before": "Bluetooth Earbuds | ElectroBazaar",
+      "after": "Bluetooth Earbuds | ElectroBazaar 免费配送"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00218",
+      "field_path": "seo.title",
+      "before": "Bluetooth Earbuds | ElectroBazaar",
+      "after": "Bluetooth Earbuds | ElectroBazaar 免费配送"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00249",
+      "field_path": "seo.title",
+      "before": "Bluetooth Earbuds | ElectroBazaar",
+      "after": "Bluetooth Earbuds | ElectroBazaar 免费配送"
+    }
+  ]
+}

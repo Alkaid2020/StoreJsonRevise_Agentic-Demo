@@ -1,0 +1,695 @@
+{
+  "run_id": "20260408_010346_rule_add_promo_tag",
+  "mode": "rule",
+  "label": "add_promo_tag",
+  "timestamp": "20260408_010346",
+  "changed_count": 98,
+  "changes": [
+    {
+      "entity": "product",
+      "id": "prod_00002",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00003",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00005",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00010",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00017",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00019",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00021",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00022",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00024",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00026",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00027",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00028",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00029",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00031",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00032",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00034",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00036",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00042",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00047",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00050",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00051",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00064",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00066",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00067",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00068",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00070",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00073",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00074",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00081",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00082",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00083",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00086",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00088",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00090",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00091",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00093",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00097",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00098",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00104",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00105",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00106",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00107",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00110",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00112",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00113",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00115",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00117",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00118",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00119",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00123",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00124",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00128",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00133",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00134",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00136",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00143",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00146",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00149",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00153",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00155",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00158",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00159",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00160",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00162",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00164",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00167",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00169",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00176",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00177",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00179",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00181",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00182",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00183",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00184",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00192",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00194",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00196",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00198",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00200",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00201",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00203",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00205",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00208",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00214",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00223",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00224",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00225",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00229",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00230",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00234",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00235",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00237",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00238",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00239",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00240",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00243",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00246",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    },
+    {
+      "entity": "product",
+      "id": "prod_00247",
+      "field_path": "promo_tag",
+      "before": null,
+      "after": "SUMMER"
+    }
+  ]
+}
